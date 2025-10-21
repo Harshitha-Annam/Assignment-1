@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Details</title>
+    <style>
+        .container{
+            position: absolute;
+            left: 50%;
+            transform: translate(-50%, 0);
+        }
+        body{
+            background-color: rgb(190, 233, 50);
+        }
+        h2{
+            color: red;
+            text-align: center;
+        }
+        form{
+            align-items: center;
+            text-align: center;
+            /* display: flex; */
+            /* flex-direction: column; */
+        }
+        input[type='submit']
+        {
+            margin-left: 60px;
+            margin-top: 10px;
+            padding: 0.8rem 2.5rem;
+            border: none;
+            color: white;
+            background-color: orangered;
+            border-radius: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Personal Details</h2>
+    <form >
+        <label>Name : <input type="text" class="text"></label><br/><br/>
+        <label>Password : <input type="password" class="text"></label><br/><br/>
+        <label>E-mail Id : <input type="email" class="text"></label><br/><br/>
+        Gender: <label><input type="radio" class="radio" name="gender">Male</label>
+        <label><input type="radio" class="radio" name="gender">Female</label><br/><br/>
+        <label> Contact#: <input type="tel" name="tel" id="tel"></label><br/><br/>
+        <h2>Educational Qualifications</h2>
+        <label>Degree : 
+            <select name="degree" id="degree">
+                <option>--Select Group</option>
+                <option value="BE/BTech">BE/B.Tech</option>
+                <option value="M.Tech">M.Tech</option>
+                <option value="Others">Others</option>
+            </select>
+        </label><br/><br/>
+        <label for="engineering">Engineering: <select name="engineering" id="engineering">
+            <option>--Select Group--</option>
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+            <option value="Civil">Civil</option>
+            <option value="Mech">Mech</option>
+            <option value="EEE">EEE</option>
+        </select></label><br/><br/>
+        Hobbies:<label></label><input type="checkbox" name="hobbies">Playing Chess</label>
+            <label><input type="checkbox" name="hobbies" id="hobbies">Reading books</label>
+            <br/><br/>
+        <label><h2>Address</h2><br/>
+        <textarea name="address" id="address" cols="30" rows="5"></textarea></label>
+            <br/><br/>
+        <label >Attach Resume: <input type="file" name="resume" id="resume"></label>
+        <br/><br/><input type="submit" value="SUBMIT">
+    </form>
+    </div>
+</body>
+</html>
